@@ -1,21 +1,21 @@
 identifier	type	label	parent	intersection	description	sce	principal quantum number	azimuthal quantum number	magnetic quantum number	see also	depiction
 ID	TYPE	AT rdfs:label^^xsd:string	SC %	SC %	AT dc:description^^xsd:string	SC %	SC 'has principal quantum number' value %	SC 'has azimuthal quantum number' value %	SC 'has magnetic quantum number' value %		
 ORBITAL:0000002	class	atomic orbital by principle quantum number	ORBITAL:0000001								
-ORBITAL:0000003	class	1 shell	ORBITAL:0000002				1				
-ORBITAL:0000004	class	2 shell	ORBITAL:0000002				2				
-ORBITAL:0000005	class	3 shell	ORBITAL:0000002				3				
-ORBITAL:0000006	class	4 shell	ORBITAL:0000002				4				
-ORBITAL:0000007	class	5 shell	ORBITAL:0000002				5				
+ORBITAL:0000003	class	1 shell	ORBITAL:0000002		In X-ray notation, called K		1
+ORBITAL:0000004	class	2 shell	ORBITAL:0000002		In X-ray notation, called L		2
+ORBITAL:0000005	class	3 shell	ORBITAL:0000002		In X-ray notation, called M		3
+ORBITAL:0000006	class	4 shell	ORBITAL:0000002		In X-ray notation, called N		4
+ORBITAL:0000007	class	5 shell	ORBITAL:0000002		In X-ray notation, called O		5
 ORBITAL:0000008	class	6 shell	ORBITAL:0000002				6				
 ORBITAL:0000009	class	7 shell	ORBITAL:0000002				7				
 ORBITAL:0000010	class	atomic orbital by azimuthal quantum number	ORBITAL:0000001								
-ORBITAL:0000011	class	s orbital	ORBITAL:0000010					0			
-ORBITAL:0000012	class	p orbital	ORBITAL:0000010					1			
-ORBITAL:0000013	class	d orbital	ORBITAL:0000010					2			
-ORBITAL:0000014	class	f orbital	ORBITAL:0000010					3			
-ORBITAL:0000015	class	g orbital	ORBITAL:0000010					4			
-ORBITAL:0000016	class	h orbital	ORBITAL:0000010					6			
-ORBITAL:0000017	class	i orbital	ORBITAL:0000010					7			
+ORBITAL:0000011	class	s orbital	ORBITAL:0000010		"""sharp"" orbital"			0
+ORBITAL:0000012	class	p orbital	ORBITAL:0000010		"""principal"" orbital"			1
+ORBITAL:0000013	class	d orbital	ORBITAL:0000010		"""diffuse"" orbital"			2
+ORBITAL:0000014	class	f orbital	ORBITAL:0000010		"""fundamental"" orbital"			3
+ORBITAL:0000015	class	g orbital	ORBITAL:0000010		orbitals g and higher are named in alphabetical order after f			4
+ORBITAL:0000016	class	h orbital	ORBITAL:0000010		orbitals g and higher are named in alphabetical order after f			6
+ORBITAL:0000017	class	i orbital	ORBITAL:0000010		orbitals g and higher are named in alphabetical order after f			7
 ORBITAL:0000018	class	atomic orbital by principle and azimuthal quantum number	ORBITAL:0000001	'ORBITAL:0000002' and 'ORBITAL:0000010'							
 ORBITAL:0000019	class	1s orbital	ORBITAL:0000018	'1 shell' and 's orbital'			1	0			https://www.physics-in-a-nutshell.com/img/content/solid-state-physics/1s-orbital.svg
 ORBITAL:0000020	class	2s orbital	ORBITAL:0000018	'2 shell' and 's orbital'			2	0			
